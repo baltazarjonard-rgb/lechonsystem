@@ -11,6 +11,8 @@ if (!$conn) {
     die("Connection failed: " . mysqli_connect_error());
 }
 mysqli_set_charset($conn, 'utf8mb4');
+mysqli_query($conn, "SET NAMES utf8mb4 COLLATE utf8mb4_general_ci");
+mysqli_query($conn, "SET collation_connection = 'utf8mb4_general_ci'");
 
 // Set timezone
 date_default_timezone_set('Asia/Manila');
