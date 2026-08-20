@@ -1,0 +1,21 @@
+﻿# IDEs and editors
+.vscode/
+.cursor/
+.qodo/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Logs and cache
+logs/
+*.log
+
+# Composer
+/vendor/
+
+# OS generated files
+.DS_Store
+Thumbs.db
